@@ -1,0 +1,8 @@
+Django==5.2.11
+djangorestframework==3.16.1
+django-environ==0.13.0
+django-cors-headers==4.9.0
+psycopg[binary]==3.3.3
+django-filter==25.2
+drf-spectacular==0.29.0
+certifi==2026.2.25
